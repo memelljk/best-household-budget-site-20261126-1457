@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumah Tangga — Anggaran Keluarga</title>
+<meta name="description" content="Rumah Tangga: catat pemasukan dan pengeluaran keluarga, atur anggaran tiap kategori, kejar tujuan tabungan, dan lihat laporan bulanan — semua tersimpan di peramban Anda.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 3 2.5 11h2.6v9.5h5.4v-6h3v6h5.4V11h2.6L12 3z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text"><strong>Rumah Tangga</strong><small>Anggaran keluarga, rapi setiap bulan</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+      <a href="#/tujuan" data-route="tujuan">Tujuan</a>
+      <a href="#/laporan" data-route="laporan">Laporan</a>
+    </nav>
+    <div class="top-actions">
+      <label class="month-picker" for="monthSelect">Bulan
+        <select id="monthSelect" aria-label="Pilih bulan"></select>
+      </label>
+      <button id="resetSampleBtn" class="btn btn-ghost" type="button" title="Kembalikan data contoh">Muat ulang contoh</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="view" aria-live="polite"></div>
+</main>
+
+<footer class="wrap site-footer">
+  <p><strong>Rumah Tangga</strong> — dibuat untuk keluarga Indonesia. Semua data hanya tersimpan di peramban Anda (localStorage); tidak ada akun, tidak ada data yang dikirim ke mana pun.</p>
+  <p class="footer-note">Angka contoh: keluarga empat orang di Makassar, November 2026. Ubah, tambah, atau hapus sesuka Anda — tombol “Muat ulang contoh” mengembalikan data awal.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
